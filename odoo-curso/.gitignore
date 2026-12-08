@@ -1,0 +1,11 @@
+# Filestore local (adjuntos, sesiones y assets compilados)
+filestore/
+
+# Archivos compilados de Python
+__pycache__/
+*.py[cod]
+
+# Editores y sistema
+.vscode/
+.idea/
+.DS_Store
